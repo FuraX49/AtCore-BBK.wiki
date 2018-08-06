@@ -1,4 +1,4 @@
-Welcome to the AtCore-BBK wiki!
+# Welcome to the AtCore-BBK wiki!
 
 # Modification fichier /boot/uEnv.txt pour activer l'écran HDMI
 
@@ -21,12 +21,15 @@ edit /usr/local/bin/atcore-bbk too adjust your screen resolution and your physic
 
 
 systemctl stop toggle
-systemctl disable toggle
-systemctl stop  octoprint
-systemctl disable  octoprint
-systemctl enable atcore 
 
+systemctl disable toggle
+
+systemctl stop  octoprint
+
+systemctl disable  octoprint
 
 systemctl enable atcore
+
 systemctl start atcore
+
 
