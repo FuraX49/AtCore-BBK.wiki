@@ -8,8 +8,11 @@ cmdline=coherent_pool=1M net.ifnames=0 quiet consoleblank=0 fbcon=rotate:0 omap_
 
 
 dpkg -i qteglfs-5.11.1_armhf.deb
+
 dpkg -i libatcore-1.0.70_armhf.deb
+
 dpkg -i atcore-bbk-0.86.0_armhf.deb
+
 
 apt-get install libpcre2-16-0
 
