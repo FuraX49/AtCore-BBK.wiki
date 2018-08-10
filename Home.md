@@ -32,13 +32,13 @@ See  https://github.com/KDE/atcore and  redeem firmware  https://github.com/Fura
 
 /lib/systemd/system/atcore.service  deamon service
 
-/usr/local/bin/atcore-bbk script shell for run program
+/usr/local/bin/atcore-bbk script shell to run the program
 
 
 
 **apt-get install libpcre2-16-0**
 
-Install the regex library that misc on Umikaze for run Atcore-BBK
+Install the regex library that is missing on Umikaze to run Atcore-BBK
 
 
 
@@ -50,7 +50,7 @@ Modify  /boot/uEnv.txt  to force screen orientation in landscape (fbcon=rotate:0
 
 
 
-Edit /usr/local/bin/atcore-bbk too adjust your screen resolution in pixels and your physical screen size in mm.
+Edit /usr/local/bin/atcore-bbk to adjust your screen resolution in pixels and your physical screen size in mm.
 
     ******* SCREEN 5" WaveShare *****************
     #export QT_QPA_EGLFS_PHYSICAL_WIDTH=108
@@ -86,15 +86,15 @@ Now you can disable toggle and octoprint and run AtCore-BBK
 
 
 
-A little static web server are include in program on http://192.168.0.3:5005/atcore.html
+A little static web server is include in the program on http://kamikaze.local:5005/atcore.html (replace with your IP as needed)
 
-You can modify the source page in /opt/atcore-bbk/static/atcore.html  
+You can modify the root page in /opt/atcore-bbk/static/atcore.html  
 
 
 
-If you want test program but you have not screen you can !
+If you want test program but do not have a touch screen you can !
 
-Edit /usr/local/bin/atcore-bbk and modify the last lignes
+Edit /usr/local/bin/atcore-bbk and modify the last lines
 
     *********** run AtCore-BBK **************************
     cd /opt/atcore-bbk
@@ -105,4 +105,4 @@ Edit /usr/local/bin/atcore-bbk and modify the last lignes
 
 
 
-Now you can see in your browser the interface (http://192.168.0.3:8050) it was slowly and strange but it works... (except matrix on jog screen that crash)
+Now you can see the interface in your browser (http://kamikaze.local:8050) it was slow and strange but it works... (except matrix on jog screen that is known to crash)
