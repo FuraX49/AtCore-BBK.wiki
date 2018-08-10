@@ -1,8 +1,8 @@
-Welcome to the AtCore-BBK wiki!
+# Welcome to the AtCore-BBK wiki!
 
 
 
-Installation
+## Installation
 
 Donwload the last debian packages on your BeagleBone from   https://github.com/FuraX49/AtCore-BBK/releases 
 
@@ -42,7 +42,7 @@ Install the regex library that misc on Umikaze for run Atcore-BBK
 
 
 
-Configuration
+## Configuration
 
 Modify  /boot/uEnv.txt  to force screen orientation in landscape (fbcon=rotate:0 ) and force resolution if you have a read edid timeout in dmesg  (video=HDMI-A-1:1024x600M@60e)
 
@@ -82,7 +82,7 @@ Now you can disable toggle and octoprint and run AtCore-BBK
 
 
 
-Features
+## Features
 
 
 
