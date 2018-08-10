@@ -4,17 +4,17 @@
 
 ## Installation
 
-Donwload the last debian packages on your BeagleBone from   https://github.com/FuraX49/AtCore-BBK/releases 
+Donwload the last debian packages on your BeagleBone from   https://github.com/FuraX49/AtCore-BBK/releases
 
 
 
-dpkg -i qteglfs-5.11.1_armhf.deb  
+**dpkg -i qteglfs-5.11.1_armhf.deb** 
 
 Install minimal Qt 5.11.1 library for run AtCore-BBK in /opt/qt511.  
 
 
 
-dpkg -i libatcore-1.0.70_armhf.deb
+**dpkg -i libatcore-1.0.70_armhf.deb**
 
 Install API library  in /opt/qt511/lib and firmware plugins in /opt/qt511/plugins/atcore.
 
@@ -22,7 +22,7 @@ See  https://github.com/KDE/atcore and  redeem firmware  https://github.com/Fura
 
 
 
-dpkg -i atcore-bbk-0.87.0_armhf.deb
+**dpkg -i atcore-bbk-0.87.0_armhf.deb**
 
 /opt/atcore-bbk/AtCore-BBK the program
 
@@ -36,7 +36,7 @@ dpkg -i atcore-bbk-0.87.0_armhf.deb
 
 
 
-apt-get install libpcre2-16-0
+**apt-get install libpcre2-16-0**
 
 Install the regex library that misc on Umikaze for run Atcore-BBK
 
